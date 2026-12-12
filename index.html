@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>sebars dev bot — Documenti Legali</title>
+  <style>
+    :root {
+      --bg: #0d131f;
+      --card: #131c2e;
+      --border: #2a3444;
+      --cyan: #00e5ff;
+      --purple: #a855f7;
+      --text: #f5f8ff;
+      --muted: #b6c3da;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #182338, var(--bg) 60%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .container {
+      max-width: 640px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      background: rgba(0, 229, 255, 0.1);
+      border: 1px solid rgba(0, 229, 255, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 10px; font-size: 28px; }
+    p { color: var(--muted); line-height: 1.6; margin: 0 0 24px; }
+    .links { display: grid; gap: 12px; }
+    a.btn {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      font-weight: 600;
+      transition: border-color 0.2s, transform 0.15s;
+    }
+    a.btn:hover {
+      border-color: var(--cyan);
+      transform: translateY(-2px);
+    }
+    a.btn span {
+      display: block;
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    footer {
+      margin-top: 24px;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">SEBARS DEV • SCRIPT SHOP</span>
+    <h1>sebars dev bot</h1>
+    <p>Documentazione legale ufficiale per l'utilizzo del bot Discord <strong>sebars dev bot</strong>.</p>
+    <div class="links">
+      <a class="btn" href="terms.html">
+        📜 Termini di Servizio (Terms of Service)
+        <span>Regole di utilizzo del bot e limitazioni di responsabilità.</span>
+      </a>
+      <a class="btn" href="privacy.html">
+        🔒 Informativa sulla Privacy (Privacy Policy)
+        <span>Quali dati vengono raccolti, come vengono salvati e come richiederne la rimozione.</span>
+      </a>
+    </div>
+    <footer>© 2026 Sebars Dev • Tutti i diritti riservati</footer>
+  </main>
+</body>
+</html>
