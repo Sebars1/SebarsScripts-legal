@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Termini di Servizio — sebars dev bot</title>
+  <title>Terms of Service / Termini di Servizio — sebars dev bot</title>
   <style>
     :root {
       --bg: #0d131f;
@@ -14,6 +14,7 @@
       --muted: #b6c3da;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -23,71 +24,150 @@
       padding: 32px 16px;
     }
     .container {
-      max-width: 800px;
+      max-width: 820px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 32px;
     }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .lang-nav { display: flex; gap: 8px; }
+    .lang-pill {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      font-size: 13px;
+      font-weight: 600;
+    }
     a { color: var(--cyan); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    h1 { margin-top: 0; font-size: 28px; }
-    h2 { margin-top: 28px; font-size: 19px; color: var(--cyan); }
+    h1 { margin-top: 0; font-size: 26px; }
+    h2 { margin-top: 26px; font-size: 18px; color: var(--cyan); }
     p, li { color: var(--muted); }
     ul { padding-left: 20px; }
     .meta { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
   </style>
 </head>
 <body>
   <main class="container">
-    <p><a href="index.html">← Torna alla home</a></p>
-    <h1>Termini di Servizio — sebars dev bot</h1>
-    <p class="meta">Ultimo aggiornamento: Dicembre 2026 • Gestito da <strong>Sebars Dev</strong></p>
+    <div class="topbar">
+      <a href="index.html">← Home</a>
+      <div class="lang-nav">
+        <a class="lang-pill" href="#it">🇮🇹 Italiano</a>
+        <a class="lang-pill" href="#en">🇬🇧 English</a>
+      </div>
+    </div>
 
-    <h2>1. Accettazione dei Termini</h2>
-    <p>
-      Utilizzando il bot Discord <strong>sebars dev bot</strong> all'interno di un server Discord, accetti di rispettare
-      i presenti Termini di Servizio, nonché i <a href="https://discord.com/terms" target="_blank" rel="noopener">Termini di Servizio</a>
-      e le <a href="https://discord.com/guidelines" target="_blank" rel="noopener">Linee Guida della Community di Discord</a>.
-    </p>
+    <section id="it">
+      <h1>Termini di Servizio — sebars dev bot</h1>
+      <p class="meta">Ultimo aggiornamento: Dicembre 2026 • Gestito da <strong>Sebars Dev</strong></p>
 
-    <h2>2. Descrizione del Servizio</h2>
-    <p>
-      <strong>sebars dev bot</strong> fornisce funzionalità di gestione della community per i server Discord di Sebars Dev, tra cui:
-    </p>
-    <ul>
-      <li>Sistema di supporto tramite ticket e salvataggio dei relativi transcript;</li>
-      <li>Messaggi e immagini di benvenuto per i nuovi membri;</li>
-      <li>Pubblicazione di changelog, annunci e presentazioni di script;</li>
-      <li>Strumenti di moderazione e amministrazione (pulizia messaggi, auto-ban tramite ID Discord, gestione staff).</li>
-    </ul>
+      <h2>1. Accettazione dei Termini</h2>
+      <p>
+        Utilizzando il bot Discord <strong>sebars dev bot</strong> all'interno di un server Discord, accetti di rispettare
+        i presenti Termini di Servizio, nonché i <a href="https://discord.com/terms" target="_blank" rel="noopener">Termini di Servizio</a>
+        e le <a href="https://discord.com/guidelines" target="_blank" rel="noopener">Linee Guida della Community di Discord</a>.
+      </p>
 
-    <h2>3. Uso Consentito</h2>
-    <p>È severamente vietato:</p>
-    <ul>
-      <li>Tentare di sfruttare bug, vulnerabilità o sovraccaricare intenzionalmente il bot;</li>
-      <li>Utilizzare il bot per spam, molestie, attività illegali o contrarie alle regole di Discord;</li>
-      <li>Abusare del sistema ticket o dei comandi di moderazione.</li>
-    </ul>
+      <h2>2. Descrizione del Servizio</h2>
+      <p><strong>sebars dev bot</strong> fornisce funzionalità di gestione della community per i server Discord di Sebars Dev, tra cui:</p>
+      <ul>
+        <li>Sistema di supporto tramite ticket e salvataggio dei relativi transcript;</li>
+        <li>Messaggi e immagini di benvenuto per i nuovi membri;</li>
+        <li>Pubblicazione di changelog, annunci e presentazioni di script;</li>
+        <li>Strumenti di moderazione e amministrazione (pulizia messaggi, auto-ban tramite ID Discord, gestione staff).</li>
+      </ul>
 
-    <h2>4. Disponibilità e Modifiche</h2>
-    <p>
-      Il servizio è fornito "così com'è" ("as is"), senza garanzie di disponibilità continua al 100%.
-      Sebars Dev si riserva il diritto di modificare, aggiornare o interrompere il bot o qualsiasi sua funzione in qualsiasi momento.
-    </p>
+      <h2>3. Uso Consentito</h2>
+      <p>È severamente vietato:</p>
+      <ul>
+        <li>Tentare di sfruttare bug, vulnerabilità o sovraccaricare intenzionalmente il bot;</li>
+        <li>Utilizzare il bot per spam, molestie, attività illegali o contrarie alle regole di Discord;</li>
+        <li>Abusare del sistema ticket o dei comandi di moderazione.</li>
+      </ul>
 
-    <h2>5. Limitazione di Responsabilità</h2>
-    <p>
-      Sebars Dev non è responsabile per eventuali danni indiretti, perdite di dati o azioni di moderazione eseguite dagli
-      amministratori o dallo staff dei server in cui il bot è utilizzato.
-    </p>
+      <h2>4. Disponibilità e Modifiche</h2>
+      <p>
+        Il servizio è fornito "così com'è" ("as is"), senza garanzie di disponibilità continua al 100%.
+        Sebars Dev si riserva il diritto di modificare, aggiornare o interrompere il bot o qualsiasi sua funzione in qualsiasi momento.
+      </p>
 
-    <h2>6. Contatti</h2>
-    <p>
-      Per domande o segnalazioni relative ai presenti Termini di Servizio, apri un ticket nel server Discord ufficiale di
-      <strong>Sebars Dev</strong> o contatta lo staff del server.
-    </p>
+      <h2>5. Limitazione di Responsabilità</h2>
+      <p>
+        Sebars Dev non è responsabile per eventuali danni indiretti, perdite di dati o azioni di moderazione eseguite dagli
+        amministratori o dallo staff dei server in cui il bot è utilizzato.
+      </p>
+
+      <h2>6. Contatti</h2>
+      <p>
+        Per domande o segnalazioni relative ai presenti Termini di Servizio, apri un ticket nel server Discord ufficiale di
+        <strong>Sebars Dev</strong> o contatta lo staff del server.
+      </p>
+    </section>
+
+    <hr />
+
+    <section id="en">
+      <h1>Terms of Service — sebars dev bot</h1>
+      <p class="meta">Last updated: December 2026 • Operated by <strong>Sebars Dev</strong></p>
+
+      <h2>1. Acceptance of Terms</h2>
+      <p>
+        By using the <strong>sebars dev bot</strong> Discord bot within a Discord server, you agree to comply with these
+        Terms of Service, as well as Discord's <a href="https://discord.com/terms" target="_blank" rel="noopener">Terms of Service</a>
+        and <a href="https://discord.com/guidelines" target="_blank" rel="noopener">Community Guidelines</a>.
+      </p>
+
+      <h2>2. Description of Service</h2>
+      <p><strong>sebars dev bot</strong> provides community management features for Sebars Dev Discord servers, including:</p>
+      <ul>
+        <li>Support ticket system and ticket transcript saving;</li>
+        <li>Welcome messages and custom welcome cards for new members;</li>
+        <li>Changelog, announcement, and script showcase publishing;</li>
+        <li>Moderation and administration tools (message purge, Discord ID auto-ban, bot staff management).</li>
+      </ul>
+
+      <h2>3. Acceptable Use</h2>
+      <p>You agree not to:</p>
+      <ul>
+        <li>Exploit bugs, vulnerabilities, or intentionally overload the bot;</li>
+        <li>Use the bot for spam, harassment, illegal activities, or anything violating Discord's rules;</li>
+        <li>Abuse the ticket system or moderation commands.</li>
+      </ul>
+
+      <h2>4. Availability and Changes</h2>
+      <p>
+        The service is provided "as is", without any guarantee of 100% uptime.
+        Sebars Dev reserves the right to modify, update, or discontinue the bot or any of its features at any time.
+      </p>
+
+      <h2>5. Limitation of Liability</h2>
+      <p>
+        Sebars Dev is not liable for any indirect damages, data loss, or moderation actions taken by server administrators
+        or staff members using the bot.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        For questions or reports regarding these Terms of Service, please open a ticket in the official
+        <strong>Sebars Dev</strong> Discord server or contact server staff.
+      </p>
+    </section>
   </main>
 </body>
 </html>

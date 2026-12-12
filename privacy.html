@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Informativa sulla Privacy — sebars dev bot</title>
+  <title>Privacy Policy / Informativa sulla Privacy — sebars dev bot</title>
   <style>
     :root {
       --bg: #0d131f;
@@ -14,6 +14,7 @@
       --muted: #b6c3da;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -23,68 +24,144 @@
       padding: 32px 16px;
     }
     .container {
-      max-width: 800px;
+      max-width: 820px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 32px;
     }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .lang-nav { display: flex; gap: 8px; }
+    .lang-pill {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      font-size: 13px;
+      font-weight: 600;
+    }
     a { color: var(--cyan); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    h1 { margin-top: 0; font-size: 28px; }
-    h2 { margin-top: 28px; font-size: 19px; color: var(--cyan); }
+    h1 { margin-top: 0; font-size: 26px; }
+    h2 { margin-top: 26px; font-size: 18px; color: var(--cyan); }
     p, li { color: var(--muted); }
     ul { padding-left: 20px; }
     .meta { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
   </style>
 </head>
 <body>
   <main class="container">
-    <p><a href="index.html">← Torna alla home</a></p>
-    <h1>Informativa sulla Privacy — sebars dev bot</h1>
-    <p class="meta">Ultimo aggiornamento: Dicembre 2026 • Gestito da <strong>Sebars Dev</strong></p>
+    <div class="topbar">
+      <a href="index.html">← Home</a>
+      <div class="lang-nav">
+        <a class="lang-pill" href="#it">🇮🇹 Italiano</a>
+        <a class="lang-pill" href="#en">🇬🇧 English</a>
+      </div>
+    </div>
 
-    <h2>1. Dati Raccolti</h2>
-    <p>
-      <strong>sebars dev bot</strong> tratta esclusivamente i dati strettamente necessari al funzionamento delle sue funzionalità su Discord:
-    </p>
-    <ul>
-      <li><strong>ID Discord di utenti, ruoli, canali e server</strong>: per gestire la configurazione del bot, i permessi dello staff, l'assegnazione di ruoli e la lista di auto-ban preventivo;</li>
-      <li><strong>Username e avatar pubblico Discord</strong>: elaborati temporaneamente in memoria per generare le immagini di benvenuto (welcome card), senza archiviazione permanente su disco;</li>
-      <li><strong>Transcript dei ticket</strong>: quando un ticket viene chiuso, i messaggi inviati all'interno del canale ticket possono essere salvati in formato testuale (<code>.txt</code>) per finalità di supporto, storico ordini e sicurezza dello staff.</li>
-    </ul>
+    <section id="it">
+      <h1>Informativa sulla Privacy — sebars dev bot</h1>
+      <p class="meta">Ultimo aggiornamento: Dicembre 2026 • Gestito da <strong>Sebars Dev</strong></p>
 
-    <h2>2. Come Vengono Usati i Dati</h2>
-    <p>I dati raccolti vengono utilizzati esclusivamente per:</p>
-    <ul>
-      <li>Fornire assistenza tecnica e commerciale tramite i ticket;</li>
-      <li>Applicare le regole di moderazione e sicurezza del server (incluso l'auto-ban tramite ID);</li>
-      <li>Mantenere le impostazioni del bot configurate dagli amministratori.</li>
-    </ul>
+      <h2>1. Dati Raccolti</h2>
+      <p><strong>sebars dev bot</strong> tratta esclusivamente i dati strettamente necessari al funzionamento delle sue funzionalità su Discord:</p>
+      <ul>
+        <li><strong>ID Discord di utenti, ruoli, canali e server</strong>: per gestire la configurazione del bot, i permessi dello staff, l'assegnazione di ruoli e la lista di auto-ban preventivo;</li>
+        <li><strong>Username e avatar pubblico Discord</strong>: elaborati temporaneamente in memoria per generare le immagini di benvenuto (welcome card), senza archiviazione permanente su disco;</li>
+        <li><strong>Transcript dei ticket</strong>: quando un ticket viene chiuso, i messaggi inviati all'interno del canale ticket possono essere salvati in formato testuale (<code>.txt</code>) per finalità di supporto, storico ordini e sicurezza dello staff.</li>
+      </ul>
 
-    <h2>3. Condivisione con Terze Parti</h2>
-    <p>
-      Sebars Dev <strong>non vende, non affitta e non condivide</strong> i dati raccolti con terze parti o servizi esterni di marketing.
-      I dati restano ospitati sull'infrastruttura del bot e sui server di Discord.
-    </p>
+      <h2>2. Come Vengono Usati i Dati</h2>
+      <p>I dati raccolti vengono utilizzati esclusivamente per:</p>
+      <ul>
+        <li>Fornire assistenza tecnica e commerciale tramite i ticket;</li>
+        <li>Applicare le regole di moderazione e sicurezza del server (incluso l'auto-ban tramite ID);</li>
+        <li>Mantenere le impostazioni del bot configurate dagli amministratori.</li>
+      </ul>
 
-    <h2>4. Conservazione e Cancellazione dei Dati</h2>
-    <p>
-      Gli ID inseriti nelle configurazioni (staff, auto-ban) restano salvati finché non vengono rimossi tramite gli appositi comandi
-      (es. <code>/staff-remove</code>, <code>/autoban-remove</code>). I transcript dei ticket vengono conservati solo per il tempo necessario
-      a gestire il supporto e la sicurezza del server.
-    </p>
-    <p>
-      Puoi richiedere in qualsiasi momento la cancellazione dei dati che ti riguardano (come transcript o ID associati) aprendo un ticket
-      o contattando l'amministrazione sul server Discord ufficiale di <strong>Sebars Dev</strong>.
-    </p>
+      <h2>3. Condivisione con Terze Parti</h2>
+      <p>
+        Sebars Dev <strong>non vende, non affitta e non condivide</strong> i dati raccolti con terze parti o servizi esterni di marketing.
+        I dati restano ospitati sull'infrastruttura del bot e sui server di Discord.
+      </p>
 
-    <h2>5. Modifiche all'Informativa</h2>
-    <p>
-      La presente informativa può essere aggiornata periodicamente in base alle nuove funzionalità del bot.
-      Eventuali modifiche verranno pubblicate su questa pagina con la data di aggiornamento.
-    </p>
+      <h2>4. Conservazione e Cancellazione dei Dati</h2>
+      <p>
+        Gli ID inseriti nelle configurazioni (staff, auto-ban) restano salvati finché non vengono rimossi tramite gli appositi comandi
+        (es. <code>/staff-remove</code>, <code>/autoban-remove</code>). I transcript dei ticket vengono conservati solo per il tempo necessario
+        a gestire il supporto e la sicurezza del server.
+      </p>
+      <p>
+        Puoi richiedere in qualsiasi momento la cancellazione dei dati che ti riguardano (come transcript o ID associati) aprendo un ticket
+        o contattando l'amministrazione sul server Discord ufficiale di <strong>Sebars Dev</strong>.
+      </p>
+
+      <h2>5. Modifiche all'Informativa</h2>
+      <p>
+        La presente informativa può essere aggiornata periodicamente in base alle nuove funzionalità del bot.
+        Eventuali modifiche verranno pubblicate su questa pagina con la data di aggiornamento.
+      </p>
+    </section>
+
+    <hr />
+
+    <section id="en">
+      <h1>Privacy Policy — sebars dev bot</h1>
+      <p class="meta">Last updated: December 2026 • Operated by <strong>Sebars Dev</strong></p>
+
+      <h2>1. Data Collected</h2>
+      <p><strong>sebars dev bot</strong> only processes data strictly necessary to operate its Discord features:</p>
+      <ul>
+        <li><strong>Discord IDs of users, roles, channels, and servers</strong>: used to store bot configuration, staff permissions, role assignments, and the preventive auto-ban list;</li>
+        <li><strong>Public Discord username and avatar</strong>: processed temporarily in memory to generate welcome card images, without permanent disk storage;</li>
+        <li><strong>Ticket transcripts</strong>: when a ticket is closed, messages sent inside the ticket channel may be saved as a text file (<code>.txt</code>) for support, order history, and staff security purposes.</li>
+      </ul>
+
+      <h2>2. How Data Is Used</h2>
+      <p>Collected data is used exclusively to:</p>
+      <ul>
+        <li>Provide technical and sales support through tickets;</li>
+        <li>Enforce server moderation and security rules (including ID-based auto-ban);</li>
+        <li>Maintain bot settings configured by server administrators.</li>
+      </ul>
+
+      <h2>3. Third-Party Sharing</h2>
+      <p>
+        Sebars Dev <strong>does not sell, rent, or share</strong> collected data with third parties or external marketing services.
+        Data remains hosted on the bot's infrastructure and Discord's servers.
+      </p>
+
+      <h2>4. Data Retention and Deletion</h2>
+      <p>
+        IDs stored in configuration (staff, auto-ban) remain saved until removed using the corresponding commands
+        (e.g., <code>/staff-remove</code>, <code>/autoban-remove</code>). Ticket transcripts are retained only as long as needed
+        for support and server security.
+      </p>
+      <p>
+        You may request deletion of your data (such as transcripts or associated IDs) at any time by opening a ticket or contacting
+        administration on the official <strong>Sebars Dev</strong> Discord server.
+      </p>
+
+      <h2>5. Changes to This Policy</h2>
+      <p>
+        This Privacy Policy may be updated periodically as new bot features are added.
+        Any changes will be published on this page with an updated date.
+      </p>
+    </section>
   </main>
 </body>
 </html>
